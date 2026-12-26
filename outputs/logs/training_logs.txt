@@ -1,0 +1,193 @@
+============================================================
+NEPALI HANDWRITTEN CHARACTER RECOGNITION
+CNN TRAINING
+============================================================
+Device: cpu
+Dataset: /home/bishwa/vscode/vs_code/GIT_HUB-bishwaghimire/nepali-handwritten-character-recognition-CNNs/datasets
+Epochs: 20
+Batch size: 32
+Image size: 64
+Learning rate: 0.001
+Random seed: 42
+
+Dataset Information
+----------------------------------------
+Number of classes: 58
+Training images: 88550
+Validation images: 18946
+
+Test dataset is reserved for evaluation.
+
+Starting training...
+
+
+Epoch [1/20]
+----------------------------------------
+Train Loss: 1.1295
+Train Accuracy: 68.47%
+Validation Loss: 0.1987
+Validation Accuracy: 94.04%
+
+Best model checkpoint saved!
+
+Epoch [2/20]
+----------------------------------------
+Train Loss: 0.4444
+Train Accuracy: 86.40%
+Validation Loss: 0.1351
+Validation Accuracy: 95.72%
+
+Best model checkpoint saved!
+
+Epoch [3/20]
+----------------------------------------
+Train Loss: 0.3334
+Train Accuracy: 89.83%
+Validation Loss: 0.1684
+Validation Accuracy: 94.18%
+
+Epoch [4/20]
+----------------------------------------
+Train Loss: 0.2717
+Train Accuracy: 91.59%
+Validation Loss: 0.0869
+Validation Accuracy: 97.32%
+
+Best model checkpoint saved!
+
+Epoch [5/20]
+----------------------------------------
+Train Loss: 0.2365
+Train Accuracy: 92.64%
+Validation Loss: 0.0830
+Validation Accuracy: 97.40%
+
+Best model checkpoint saved!
+
+Epoch [6/20]
+----------------------------------------
+Train Loss: 0.2129
+Train Accuracy: 93.39%
+Validation Loss: 0.0707
+Validation Accuracy: 97.71%
+
+Best model checkpoint saved!
+
+Epoch [7/20]
+----------------------------------------
+Train Loss: 0.1971
+Train Accuracy: 94.00%
+Validation Loss: 0.0602
+Validation Accuracy: 98.18%
+
+Best model checkpoint saved!
+
+Epoch [8/20]
+----------------------------------------
+Train Loss: 0.1818
+Train Accuracy: 94.39%
+Validation Loss: 0.0638
+Validation Accuracy: 97.98%
+
+Epoch [9/20]
+----------------------------------------
+Train Loss: 0.1717
+Train Accuracy: 94.63%
+Validation Loss: 0.1311
+Validation Accuracy: 96.28%
+
+Epoch [10/20]
+----------------------------------------
+Train Loss: 0.1617
+Train Accuracy: 94.98%
+Validation Loss: 0.0503
+Validation Accuracy: 98.47%
+
+Best model checkpoint saved!
+
+Epoch [11/20]
+----------------------------------------
+Train Loss: 0.1573
+Train Accuracy: 95.18%
+Validation Loss: 0.0440
+Validation Accuracy: 98.69%
+
+Best model checkpoint saved!
+
+Epoch [12/20]
+----------------------------------------
+Train Loss: 0.1439
+Train Accuracy: 95.56%
+Validation Loss: 0.0439
+Validation Accuracy: 98.71%
+
+Best model checkpoint saved!
+
+Epoch [13/20]
+----------------------------------------
+Train Loss: 0.1379
+Train Accuracy: 95.68%
+Validation Loss: 0.0488
+Validation Accuracy: 98.56%
+
+Epoch [14/20]
+----------------------------------------
+Train Loss: 0.1339
+Train Accuracy: 95.88%
+Validation Loss: 0.0483
+Validation Accuracy: 98.51%
+
+Epoch [15/20]
+----------------------------------------
+Train Loss: 0.1298
+Train Accuracy: 96.06%
+Validation Loss: 0.0439
+Validation Accuracy: 98.75%
+
+Best model checkpoint saved!
+
+Epoch [16/20]
+----------------------------------------
+Train Loss: 0.1274
+Train Accuracy: 96.08%
+Validation Loss: 0.0390
+Validation Accuracy: 98.92%
+
+Best model checkpoint saved!
+
+Epoch [17/20]
+----------------------------------------
+Train Loss: 0.1231
+Train Accuracy: 96.27%
+Validation Loss: 0.0426
+Validation Accuracy: 98.75%
+
+Epoch [18/20]
+----------------------------------------
+Train Loss: 0.1147
+Train Accuracy: 96.45%
+Validation Loss: 0.0432
+Validation Accuracy: 98.80%
+
+Epoch [19/20]
+----------------------------------------
+Train Loss: 0.1155
+Train Accuracy: 96.39%
+Validation Loss: 0.0401
+Validation Accuracy: 98.91%
+
+Epoch [20/20]
+----------------------------------------
+Train Loss: 0.1138
+Train Accuracy: 96.50%
+Validation Loss: 0.0421
+Validation Accuracy: 98.76%
+
+============================================================
+TRAINING COMPLETED
+============================================================
+Best validation accuracy: 98.92%
+Model saved: /home/bishwa/vscode/vs_code/GIT_HUB-bishwaghimire/nepali-handwritten-character-recognition-CNNs/outputs/models/best_model.pth
+History saved: /home/bishwa/vscode/vs_code/GIT_HUB-bishwaghimire/nepali-handwritten-character-recognition-CNNs/outputs/logs/training_history.csv
+
+Run evaluate.py separately to evaluate the test dataset.

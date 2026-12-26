@@ -1,0 +1,29 @@
+.python-version
+.venv/
+note.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets
+data/
+datasets/
+test-data/
+*.zip
+
+# Model checkpoints
+outputs/models/*.pth
+outputs/models/*.pt
+
+# Temporary files
+.DS_Store
+*.log
+
+# IDE
+.vscode/
+.idea/
